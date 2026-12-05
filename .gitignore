@@ -1,0 +1,49 @@
+
+*.zip
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+# .venv is intentionally NOT ignored
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files and generated output
+*.tmp
+*.bak
+*.swp
+*.log
+/tmp/
+deal.txt
+soup.html
+
+# Selenium / Firefox browser profiles
+amazon-profile/
+firefox-profile/
+geckodriver.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frugal Book Deals</title><link rel="stylesheet" href="app.css"></head>
+<body><header><div><h1>Frugal Book Deals</h1><p>Collect, resolve, review, and post ebook deals.</p></div><div class="head-right"><button id="serverStatus" class="server-status" type="button" disabled>Checking posting service…</button><label class="subreddit">Post to <select id="subreddit"><option>r/ebookdeals</option><option>r/test</option></select></label></div></header>
+<main>
+<section class="pane paste-pane"><div class="pane-title"><h2>1 · Paste URLs</h2><span class="count" id="pasteCount">0 queued</span></div><textarea id="urlInput" rows="4" placeholder="Paste one or more eReaderIQ or retailer URLs here…"></textarea><div class="actions"><button id="addUrls" class="primary">Add to queue</button><span id="status" role="status">Ready</span></div></section>
+<div class="columns">
+<section class="pane"><div class="pane-title"><h2>2 · Unresolved URLs</h2><span class="count" id="unresolvedCount">0</span></div><div id="unresolved" class="list"></div></section>
+<section class="pane"><div class="pane-title"><h2>3 · Resolved / unposted</h2><span class="count" id="resolvedCount">0</span></div><div id="resolved" class="list"></div></section>
+</div>
+<section class="pane preview-pane"><div class="pane-title"><h2>4 · Preview</h2><span class="count" id="previewCount">0 pending</span></div><p class="hint">One book at a time. Choose Preview post from the resolved queue to focus an item here. Missing prices and ambiguous creators are highlighted.</p><div id="previews" class="preview-list"></div></section>
+<section class="pane"><div class="pane-title"><h2>5 · Recently posted / discarded</h2><span class="count">Last 5</span></div><div id="recent" class="recent-list"></div></section>
+<footer>Queue data is saved in Firefox storage. The local Python posting service uses its configured address and port, defaulting to localhost:8765.</footer>
+</main><script src="app.js"></script></body></html>
