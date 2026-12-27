@@ -1,0 +1,90 @@
+{
+  "manifest_version": 3,
+  "name": "Frugal Book Deals",
+  "version": "0.7.5",
+  "description": "Queue, review, and post ebook deals to Reddit.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "frugal-book-deals@example.local",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "declarativeNetRequest",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://www.reddit.com/*",
+    "https://reddit.com/*",
+    "https://oauth.reddit.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Open Frugal Book Deals"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://amazon.com/*",
+        "https://*.amazon.com/*",
+        "https://amazon.ca/*",
+        "https://*.amazon.ca/*",
+        "https://amazon.com.au/*",
+        "https://*.amazon.com.au/*",
+        "https://amazon.co.uk/*",
+        "https://*.amazon.co.uk/*",
+        "https://amazon.de/*",
+        "https://*.amazon.de/*",
+        "https://amazon.fr/*",
+        "https://*.amazon.fr/*",
+        "https://amazon.it/*",
+        "https://*.amazon.it/*",
+        "https://amazon.es/*",
+        "https://*.amazon.es/*",
+        "https://amazon.co.jp/*",
+        "https://*.amazon.co.jp/*",
+        "https://amazon.in/*",
+        "https://*.amazon.in/*",
+        "https://amazon.com.br/*",
+        "https://*.amazon.com.br/*",
+        "https://amazon.com.mx/*",
+        "https://*.amazon.com.mx/*",
+        "https://amazon.nl/*",
+        "https://*.amazon.nl/*",
+        "https://amazon.se/*",
+        "https://*.amazon.se/*",
+        "https://amazon.pl/*",
+        "https://*.amazon.pl/*",
+        "https://amazon.com.tr/*",
+        "https://*.amazon.com.tr/*",
+        "https://amazon.ae/*",
+        "https://*.amazon.ae/*",
+        "https://amazon.sa/*",
+        "https://*.amazon.sa/*",
+        "https://amazon.sg/*",
+        "https://*.amazon.sg/*",
+        "https://amazon.eg/*",
+        "https://*.amazon.eg/*",
+        "https://kobo.com/*",
+        "https://*.kobo.com/*",
+        "https://barnesandnoble.com/*",
+        "https://*.barnesandnoble.com/*",
+        "https://play.google.com/*",
+        "https://*.play.google.com/*",
+        "https://books.apple.com/*",
+        "https://*.books.apple.com/*"
+      ],
+      "js": [
+        "amazon.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

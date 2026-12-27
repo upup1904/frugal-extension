@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Frugal Book Deals",
+  "version": "0.6.0",
+  "description": "Queue, review, and post ebook deals to Reddit.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://www.reddit.com/*",
+    "https://reddit.com/*",
+    "https://oauth.reddit.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Frugal Book Deals"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "amazon.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
